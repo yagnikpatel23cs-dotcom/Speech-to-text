@@ -17,7 +17,7 @@ A simple AI-powered Speech-to-Text application built using OpenAI Whisper.
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-speech-to-text.git
+git clone https://github.com/yagnikpatel23cs-dotcom/ai-speech-to-text.git
 cd ai-speech-to-text
 pip install -r requirements.txt
 ```
@@ -34,4 +34,5 @@ FFmpeg must be installed and added to system PATH.
 ---
 
 ## 👨‍💻 Author
+
 Yagnik Patel
